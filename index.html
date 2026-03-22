@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="4U Crédito - Crédito fácil, rápido e sem burocracia. As melhores soluções financeiras para você.">
+  <title>4U Crédito | Suas Melhores Soluções Financeiras</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- HEADER/NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <div class="navbar-brand">
+        <img src="img/logo.png" alt="4U Crédito" class="logo-img">
+      </div>
+      <nav class="nav-menu">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#creditos" class="nav-link">Créditos</a>
+        <a href="#simulacao" class="nav-link">Simulação</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <span class="hero-tag">Mais de 2.000 clientes satisfeitos</span>
+        <h1 class="hero-title">Crédito fácil, rápido e sem burocracia</h1>
+        <p class="hero-subtitle">A 4U conecta você às melhores soluções financeiras para realizar seus planos.</p>
+        <div class="hero-btns">
+          <button class="btn btn-primary btn-lg" onclick="scrollToSimulacao()">Simular agora</button>
+          <a class="btn btn-secondary" href="https://wa.me/5511999999999" target="_blank">Fale no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <div class="hero-image-wrap">
+          <img src="img/banner.png"
+            alt="Financeira 4U Crédito" class="hero-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALIDADES DE CRÉDITO -->
+  <section class="creditos" id="creditos">
+    <div class="container">
+      <h2 class="section-title">Nossas Modalidades de Crédito</h2>
+
+      <div class="creditos-grid">
+        <!-- Card 1: FGTS -->
+        <div class="credit-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M12 2L15.09 8.26H22L17.82 12.46L19.91 18.72L12 14.54L4.09 18.72L6.18 12.46L2 8.26H8.91L12 2Z"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Resgate do FGTS</h3>
+          <ul class="card-features">
+            <li>✓ Processo 100% online, sem burocracia e sem filas</li>
+            <li>✓ Sem consulta SPC/Serasa</li>
+            <li>✓ Dinheiro na conta em poucos minutos</li>
+          </ul>
+        </div>
+
+        <!-- Card 2: CLT -->
+        <div class="credit-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Empréstimo CLT</h3>
+          <ul class="card-features">
+            <li>✓ Para trabalhadores com registro em carteira</li>
+            <li>✓ Parcelas na folha de pagamento</li>
+            <li>✓ Taxas reduzidas e competitivas</li>
+          </ul>
+        </div>
+
+        <!-- Card 3: Bolsa Família -->
+        <div class="credit-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Bolsa Família</h3>
+          <ul class="card-features">
+            <li>✓ Crédito acessível para beneficiários</li>
+            <li>✓ Processo simples e rápido</li>
+            <li>✓ Ideal para emergências</li>
+          </ul>
+        </div>
+
+        <!-- Card 4: Energia -->
+        <div class="credit-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3>Crédito na Conta de Energia</h3>
+          <ul class="card-features">
+            <li>✓ Parcelamento na conta de energia</li>
+            <li>✓ Sem burocracia</li>
+            <li>✓ Aprovação facilitada</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETALHES DOS EMPRÉSTIMOS -->
+  <section class="detalhes">
+    <div class="container">
+      <h2 class="section-title">Como Funciona</h2>
+
+      <div class="detalhes-grid">
+        <div class="detalhe-item">
+          <div class="detalhe-number">1</div>
+          <h3>Simulação</h3>
+          <p>Preencha nosso formulário rápido com seus dados básicos e descubra quanto você pode pegar emprestado.</p>
+        </div>
+
+        <div class="detalhe-item">
+          <div class="detalhe-number">2</div>
+          <h3>Análise Express</h3>
+          <p>Nossa equipe analisa seu perfil em tempo real para ofertar as melhores condições de crédito.</p>
+        </div>
+
+        <div class="detalhe-item">
+          <div class="detalhe-number">3</div>
+          <h3>Documentação</h3>
+          <p>Envie os documentos necessários de forma digital e segura através da nossa plataforma.</p>
+        </div>
+
+        <div class="detalhe-item">
+          <div class="detalhe-number">4</div>
+          <h3>Aprovação</h3>
+          <p>Receba a aprovação sem complicações e com a tranquilidade que você merece.</p>
+        </div>
+
+        <div class="detalhe-item">
+          <div class="detalhe-number">5</div>
+          <h3>Liberação</h3>
+          <p>O dinheiro cai na sua conta em poucos minutos. Rápido, seguro e sem surpresas.</p>
+        </div>
+
+        <div class="detalhe-item">
+          <div class="detalhe-number">6</div>
+          <h3>Suporte</h3>
+          <p>Equipe dedicada pronta para ajudar com qualquer dúvida durante todo o processo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULAÇÃO DE EMPRÉSTIMO -->
+  <section class="simulacao" id="simulacao">
+    <div class="container">
+      <h2 class="section-title">Simule Seu Crédito Agora</h2>
+      <p class="section-subtitle">Descubra quanto você pode pegar emprestado em apenas alguns cliques</p>
+
+      <div class="simulacao-container">
+        <form id="formularioSimulacao" class="formulario-simulacao">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+          </div>
+
+          <div class="form-group">
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" maxlength="14" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(00) 9 0000-0000" maxlength="15" required>
+            </div>
+
+            <div class="form-group">
+              <label for="dataNascimento">Data de nascimento</label>
+              <input type="date" id="dataNascimento" name="dataNascimento" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cep">CEP</label>
+              <input type="text" id="cep" name="cep" placeholder="00000-000" maxlength="9" required>
+            </div>
+
+            <div class="form-group">
+              <label for="cidade">Cidade</label>
+              <input type="text" id="cidade" name="cidade" placeholder="Digite sua cidade" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="estado">Estado</label>
+            <select id="estado" name="estado" required>
+              <option value="">Selecione um estado</option>
+              <option value="AC">Acre</option>
+              <option value="AL">Alagoas</option>
+              <option value="AP">Amapá</option>
+              <option value="AM">Amazonas</option>
+              <option value="BA">Bahia</option>
+              <option value="CE">Ceará</option>
+              <option value="DF">Distrito Federal</option>
+              <option value="ES">Espírito Santo</option>
+              <option value="GO">Goiás</option>
+              <option value="MA">Maranhão</option>
+              <option value="MT">Mato Grosso</option>
+              <option value="MS">Mato Grosso do Sul</option>
+              <option value="MG">Minas Gerais</option>
+              <option value="PA">Pará</option>
+              <option value="PB">Paraíba</option>
+              <option value="PR">Paraná</option>
+              <option value="PE">Pernambuco</option>
+              <option value="PI">Piauí</option>
+              <option value="RJ">Rio de Janeiro</option>
+              <option value="RN">Rio Grande do Norte</option>
+              <option value="RS">Rio Grande do Sul</option>
+              <option value="RO">Rondônia</option>
+              <option value="RR">Roraima</option>
+              <option value="SC">Santa Catarina</option>
+              <option value="SP">São Paulo</option>
+              <option value="SE">Sergipe</option>
+              <option value="TO">Tocantins</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-submit">
+            Enviar no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <section class="depoimentos">
+    <div class="container">
+      <h2 class="section-title">Nossos Clientes Aprovam</h2>
+    </div>
+
+    <div class="depoimentos-imagem">
+      <img src="img/cliente.png"
+        alt="Clientes satisfeitos da 4U Crédito" class="depoimentos-img">
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="container">
+      <h2>Chegou a hora de tirar seus sonhos do papel</h2>
+      <p>A 4U Crédito te ajuda a conquistar tudo aquilo que você planejou</p>
+      <button class="btn btn-primary btn-lg" onclick="scrollToSimulacao()">
+        Começar Agora
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="img/logo2.png" alt="4U Crédito" class="footer-logo">
+          <p>A solução financeira <br> que você precisa.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#creditos">Créditos</a></li>
+            <li><a href="#simulacao">Simulação</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="tel:+5511999999999">@4ucredoficial</a></li>
+            <li><a href="mailto:contato@4ucredito.com.br">contato@4ucred.com.br</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 4UCRED | Todos os direitos reservados.</p>
+        <p>
+          Desenvolvido por
+          <a href="https://instagram.com/brandcode" target="_blank" rel="noopener noreferrer">
+            BrandCode Solutions
+          </a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
